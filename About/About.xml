@@ -1,9 +1,10 @@
 <?xml version="1.0" encoding="utf-8"?>
 <ModMetaData>
-  <name>Stockpile Stack Limit Next</name>
+  <name>Stockpile Stack Limit Next - 1.7 Fix (Continued)</name>
   <modVersion>1.0.3</modVersion>
-  <packageId>fix.StockpileStackLimitPatch</packageId>
+  <packageId>worldleader.stockpilestacklimitnext</packageId>
   <author>fix</author>
+  <url>https://github.com/fuzser/Stockpile-Stack-Limit-Next-1.7-Fix</url>
   <supportedVersions>
     <li>1.0</li>
     <li>1.1</li>
@@ -26,14 +27,18 @@
     <li>brrainz.harmony</li>
     <li>mehni.pickupandhaul</li>
   </loadAfter>
-  <description>Set a per-cell stack limit for storage zones. Requires Harmony; load after Pick Up And Haul when enabled.
-In RimWorld 1.6 / 1.7, 0 means no storage; disable SSL for vanilla behaviour. Positive limits cannot exceed the item's native stack limit.
-Enable only one version of Stockpile Stack Limit at a time.
+  <description>Set a per-cell stack limit for stockpile zones.
 
-为储区设置每格堆叠上限。需要 Harmony；使用 Pick Up And Haul 时，本模组排在其后。
-RimWorld 1.6 / 1.7 中，0 表示禁止存放，取消 SSL 勾选恢复原版行为；正数限制不超过物品原生上限。
-请勿同时启用原版、Continued 或其他重复副本。1.0—1.5 沿用历史版本，1.6—1.7 使用本项目版本。
+This continued edition includes a dedicated RimWorld 1.7 fix for transport pods opening near a map edge, preventing repeated IndexOutOfRangeException errors during item placement.
 
-Credits / 鸣谢：Ilyaki、Darkside、sellophane、Mlie。
+Requires Harmony. Load after Pick Up And Haul when both are enabled. In 1.6/1.7, a limit of 0 blocks storage; disable SSL to restore vanilla behavior. Enable only one Stockpile Stack Limit edition at a time.
+
+为储区设置每格堆叠数量上限。
+
+本续作版包含独立的 RimWorld 1.7 修复：运输舱在地图边缘打开时，不再因越界检查触发大量 IndexOutOfRangeException。
+
+需要 Harmony；同时使用 Pick Up And Haul 时请排在其后。1.6/1.7 中，限制为 0 表示禁止存放，取消 SSL 可恢复原版行为。请勿与原版或其他续作版同时启用。
+
+原作者与历代维护者 / Credits: Ilyaki, Darkside, sellophane, Mlie.
 </description>
 </ModMetaData>

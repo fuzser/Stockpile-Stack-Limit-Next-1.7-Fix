@@ -2,6 +2,9 @@
 
 An independent RimWorld 1.7 compatibility fix for **Stockpile Stack Limit Next**.
 
+- In-game title: **Stockpile Stack Limit Next - 1.7 Fix (Continued)**
+- Package ID: `worldleader.stockpilestacklimitnext`
+
 ## Fix
 
 RimWorld may ask `GenPlace.PlaceSpotQualityAt` to evaluate cells outside the map when a transport pod opens near a map edge. The original Harmony prefix queried the haul destination grid before validating the cell, causing repeated `IndexOutOfRangeException` errors.
