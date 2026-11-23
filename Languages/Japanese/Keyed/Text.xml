@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <SSL.TotalLimit>最大スタック数</SSL.TotalLimit>
+  <SSL.SettingsCategory>Stockpile Stack Limit Next</SSL.SettingsCategory>
+  <SSL.PresetHeader>プリセット値</SSL.PresetHeader>
+  <SSL.PresetDefault>0（デフォルト：保管不可）</SSL.PresetDefault>
+  <SSL.Remove>削除</SSL.Remove>
+  <SSL.Fixed>固定</SSL.Fixed>
+  <SSL.Add>追加</SSL.Add>
+  <SSL.PresetCapReached>プリセットはこれ以上追加できません（最大12件）。</SSL.PresetCapReached>
+  <SSL.PriorityBehavior>制限を有効にしたときの保管優先度</SSL.PriorityBehavior>
+  <SSL.PriorityCritical>最優先（Critical）</SSL.PriorityCritical>
+  <SSL.PriorityPlusOne>優先度を1段階上げる</SSL.PriorityPlusOne>
+  <SSL.Other>その他</SSL.Other>
+</LanguageData>

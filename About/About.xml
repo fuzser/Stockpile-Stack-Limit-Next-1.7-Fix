@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ModMetaData>
+  <name>Stockpile Stack Limit Next</name>
+  <modVersion>1.0.3</modVersion>
+  <packageId>fix.StockpileStackLimitPatch</packageId>
+  <author>fix</author>
+  <supportedVersions>
+    <li>1.0</li>
+    <li>1.1</li>
+    <li>1.2</li>
+    <li>1.3</li>
+    <li>1.4</li>
+    <li>1.5</li>
+    <li>1.6</li>
+    <li>1.7</li>
+  </supportedVersions>
+  <modDependencies>
+    <li>
+      <packageId>brrainz.harmony</packageId>
+      <displayName>Harmony</displayName>
+      <steamWorkshopUrl>steam://url/CommunityFilePage/2009463077</steamWorkshopUrl>
+      <downloadUrl>https://github.com/pardeike/HarmonyRimWorld/releases/latest</downloadUrl>
+    </li>
+  </modDependencies>
+  <loadAfter>
+    <li>brrainz.harmony</li>
+    <li>mehni.pickupandhaul</li>
+  </loadAfter>
+  <description>Set a per-cell stack limit for storage zones. Requires Harmony; load after Pick Up And Haul when enabled.
+In RimWorld 1.6 / 1.7, 0 means no storage; disable SSL for vanilla behaviour. Positive limits cannot exceed the item's native stack limit.
+Enable only one version of Stockpile Stack Limit at a time.
+
+为储区设置每格堆叠上限。需要 Harmony；使用 Pick Up And Haul 时，本模组排在其后。
+RimWorld 1.6 / 1.7 中，0 表示禁止存放，取消 SSL 勾选恢复原版行为；正数限制不超过物品原生上限。
+请勿同时启用原版、Continued 或其他重复副本。1.0—1.5 沿用历史版本，1.6—1.7 使用本项目版本。
+
+Credits / 鸣谢：Ilyaki、Darkside、sellophane、Mlie。
+</description>
+</ModMetaData>
