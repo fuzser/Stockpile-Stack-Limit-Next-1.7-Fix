@@ -3,7 +3,7 @@
   <name>Stockpile Stack Limit Next - 1.7 Fix (Continued)</name>
   <modVersion>1.0.3</modVersion>
   <packageId>worldleader.stockpilestacklimitnext</packageId>
-  <author>fix</author>
+  <author>WorldLeader</author>
   <url>https://github.com/fuzser/Stockpile-Stack-Limit-Next-1.7-Fix</url>
   <supportedVersions>
     <li>1.0</li>
@@ -39,6 +39,7 @@ Requires Harmony. Load after Pick Up And Haul when both are enabled. In 1.6/1.7,
 
 需要 Harmony；同时使用 Pick Up And Haul 时请排在其后。1.6/1.7 中，限制为 0 表示禁止存放，取消 SSL 可恢复原版行为。请勿与原版或其他续作版同时启用。
 
-原作者与历代维护者 / Credits: Ilyaki, Darkside, sellophane, Mlie.
+Original author: Ilyaki. Previous maintainers and contributors: Darkside, sellophane, Mlie.
+原作者：Ilyaki。历代维护者与贡献者：Darkside、sellophane、Mlie。
 </description>
 </ModMetaData>
