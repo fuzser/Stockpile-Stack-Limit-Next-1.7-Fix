@@ -3,7 +3,7 @@
 An independent RimWorld 1.7 compatibility fix for **Stockpile Stack Limit Next**.
 
 - In-game title: **Stockpile Stack Limit Next - 1.7 Fix (Continued)**
-- Package ID: `worldleader.stockpilestacklimitnext`
+- Package ID: `fix.StockpileStackLimitPatch`
 - Maintainer: **WorldLeader**
 
 ## Fix

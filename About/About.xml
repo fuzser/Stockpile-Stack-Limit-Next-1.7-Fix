@@ -2,7 +2,7 @@
 <ModMetaData>
   <name>Stockpile Stack Limit Next - 1.7 Fix (Continued)</name>
   <modVersion>1.0.3</modVersion>
-  <packageId>worldleader.stockpilestacklimitnext</packageId>
+  <packageId>fix.StockpileStackLimitPatch</packageId>
   <author>WorldLeader</author>
   <url>https://github.com/fuzser/Stockpile-Stack-Limit-Next-1.7-Fix</url>
   <supportedVersions>
