@@ -2,6 +2,8 @@
 
 An independent RimWorld 1.7 compatibility fix for **Stockpile Stack Limit Next**.
 
+Set a stack limit per cell in each stockpile zone. In RimWorld 1.6 and 1.7, a limit of `0` blocks storage in that zone. Disable the stack limit for the zone to restore vanilla storage behavior.
+
 - In-game title: **Stockpile Stack Limit Next - 1.7 Fix (Continued)**
 - Package ID: `worldleader.stockpilestacklimitnext`
 - Maintainer: **WorldLeader**
@@ -15,6 +17,8 @@ The 1.7 assembly now returns control to the base game for out-of-bounds cells be
 ## Installation
 
 Copy the repository folder into the RimWorld `Mods` directory and enable this mod together with Harmony. Do not enable another Stockpile Stack Limit variant at the same time.
+
+If you also use Pick Up And Haul, load Stockpile Stack Limit Next after it.
 
 ## Development
 
@@ -32,3 +36,7 @@ Original work and later maintenance are credited in [THIRD_PARTY_NOTICES.md](THI
 ---
 
 这是 **Stockpile Stack Limit Next** 的 RimWorld 1.7 独立修复版。修复运输舱在地图边缘打开时，Mod 补丁访问越界网格导致的重复 `IndexOutOfRangeException`。请勿与其他 Stockpile Stack Limit 版本同时启用。
+
+可以为各储存区设置每格堆叠数量上限。在 RimWorld 1.6 和 1.7 中，上限设为 `0` 会禁止该储存区存放物品。关闭该区的堆叠限制即可恢复原版行为。
+
+需要 Harmony。同时使用 Pick Up And Haul 时，请把 Stockpile Stack Limit Next 排在其后。
